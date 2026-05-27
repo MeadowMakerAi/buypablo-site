@@ -11,12 +11,18 @@
   --dark: #0A0A0A;
   --off-white: #F5F5F3;
 
+  /* A11y muted text tokens — meet WCAG 2.1 AA 4.5:1 against #001A4D */
+  --muted-on-deep: #94a0bd;
+  --muted-on-blue: #b8c8e8;
+  --yellow-on-light: #B58900; /* Yellow #FDDA00 fails contrast on white; use gold for accents on light bg */
+
   /* Flavor accents */
   --pineapple-marker: #EA698C;
   --sunday-grape: #6E3FA3;
   --terp-taxi: #FFCD00;
   --mangonada: #FC4C02;
   --marmalade: #FCA311;
+  --marmalade-text: #B85C00; /* a11y-safe darker variant for white-bg use */
   --pie-face: #EE2737;
   --watermelon-gusher: #00855A;
 }
@@ -365,6 +371,13 @@ a {
 
 .text--yellow {
   color: var(--yellow);
+}
+
+/* Yellow on light backgrounds fails WCAG contrast (1.38:1 on white).
+   Override with darker gold for accents inside white sections. */
+.section--white .text--yellow,
+.section__heading--blue .text--yellow {
+  color: var(--yellow-on-light);
 }
 
 .hero__sub {
@@ -1019,7 +1032,7 @@ a {
   font-size: 0.8rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  opacity: 0.4;
+  color: var(--muted-on-deep);
   margin-top: 0.3rem;
 }
 
@@ -1051,7 +1064,7 @@ a {
   font-size: 0.8rem;
   line-height: 1.8;
   letter-spacing: 0.05em;
-  opacity: 0.35;
+  color: var(--muted-on-deep);
 }
 
 /* ── Responsive ── */

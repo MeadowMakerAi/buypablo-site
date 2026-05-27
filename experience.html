@@ -25,6 +25,15 @@
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
     html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 
+    /* Screen-reader-only utility */
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0);
+      white-space: nowrap; border: 0;
+    }
+
     body {
       font-family: 'Bebas Neue', 'Impact', 'Arial Black', sans-serif;
       background: var(--dark);
@@ -365,7 +374,7 @@
       font-family: 'Space Grotesk', sans-serif;
       font-size: 0.7rem;
       letter-spacing: 0.15em;
-      opacity: 0.25;
+      color: #94a0bd; /* WCAG AA 4.5:1 on #001A4D */
     }
 
     /* ── Closing ── */
@@ -473,20 +482,20 @@
 <body>
 
   <!-- Minimal nav — escape hatch for mobile users -->
-  <nav style="position:fixed; top:0; left:0; right:0; z-index:300; padding:1rem 1.5rem; display:flex; justify-content:space-between; align-items:center; pointer-events:none;">
+  <nav aria-label="Primary" style="position:fixed; top:0; left:0; right:0; z-index:300; padding:1rem 1.5rem; display:flex; justify-content:space-between; align-items:center; pointer-events:none;">
     <a href="index.html" style="pointer-events:auto; color:var(--white); font-family:'Bebas Neue',sans-serif; font-size:1.8rem; letter-spacing:0.1em; text-decoration:none; opacity:0.7; transition:opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">PABLO</a>
-    <a href="index.html" style="pointer-events:auto; color:var(--yellow); font-family:'Space Grotesk',sans-serif; font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; text-decoration:none; opacity:0.5; transition:opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.5'">← Back</a>
+    <a href="index.html" style="pointer-events:auto; color:var(--yellow); font-family:'Space Grotesk',sans-serif; font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; text-decoration:none; opacity:0.75; transition:opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.75'">← Back</a>
   </nav>
 
-  <nav class="progress" id="progress"></nav>
-  <div class="counter" id="counter">01 / 11</div>
+  <nav class="progress" id="progress" aria-label="Scene progress"></nav>
+  <div class="counter" id="counter" aria-hidden="true">01 / 11</div>
 
-  <div class="film" id="film">
+  <main class="film" id="film">
 
     <!-- 01: TITLE -->
     <section class="scene scene--blue scene--title" data-scene="1">
       <div style="text-align:center; position:relative; z-index:2;">
-        <div class="title-logo r r--scale d1">PABLO</div>
+        <h1 class="title-logo r r--scale d1">PABLO</h1>
         <p class="title-tagline r d2">Fresh Frozen Cannabis</p>
       </div>
       <div class="title-scroll r d3">
@@ -671,7 +680,7 @@
       </div>
     </section>
 
-  </div>
+  </main>
 
   <script>
     const film = document.getElementById('film');
@@ -713,7 +722,7 @@
             }
           });
           counterEl.style.color = light ? 'var(--blue)' : '';
-          counterEl.style.opacity = light ? '0.2' : '';
+          counterEl.style.opacity = light ? '1' : '';
         }
       });
     }, { root: film, threshold: 0.55 });
