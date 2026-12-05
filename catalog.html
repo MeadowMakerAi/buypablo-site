@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="The Pablo asset studio: product images, source artwork and motion, with provenance and review status.">
+  <title>Asset Studio · Pablo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/catalog.css">
+  <script src="assets/catalog.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#asset-grid">Skip to assets</a>
+  <header class="studio-nav">
+    <a class="studio-brand" href="index.html" aria-label="Pablo home"><img src="assets/images/pablo-logo.svg" width="148" height="90" alt="Pablo"></a>
+    <span class="studio-nav__title">Asset studio</span>
+    <a class="studio-back" href="index.html">Back to Pablo</a>
+  </header>
+  <main>
+    <section class="studio-intro wrap">
+      <div>
+        <p class="eyebrow">The Pablo collection</p>
+        <h1>Made to<br><span>stand out.</span></h1>
+      </div>
+      <div class="studio-intro__copy">
+        <p>Product images. Original artwork. Motion.</p>
+        <p class="body-copy">One place to inspect, compare, and pick the right Pablo asset. Every file keeps its source and review status.</p>
+        <div class="studio-intro__meta"><span id="asset-total">Loading collection</span><a href="assets/catalog.json" download="pablo-asset-catalog.json">Download the index</a></div>
+      </div>
+    </section>
+    <section class="studio-library" aria-labelledby="library-heading">
+      <div class="wrap">
+        <div class="library-topline">
+          <h2 id="library-heading">Explore the assets</h2>
+          <p id="result-count" role="status" aria-live="polite">Loading assets…</p>
+        </div>
+        <form class="filters" id="catalog-filters" role="search" aria-label="Find an asset">
+          <div class="filter-search">
+            <label for="asset-search">Search</label>
+            <input id="asset-search" name="q" type="search" placeholder="Flavor, format, or asset name" autocomplete="off">
+          </div>
+          <div><label for="asset-line">Collection</label><select id="asset-line" name="line"><option value="">All collections</option></select></div>
+          <div><label for="asset-kind">Asset type</label><select id="asset-kind" name="kind"><option value="">All types</option></select></div>
+          <div><label for="asset-status">Stage</label><select id="asset-status" name="status"><option value="">All stages</option></select></div>
+          <button class="reset" type="reset">Reset</button>
+        </form>
+        <div class="asset-grid" id="asset-grid" tabindex="-1" aria-label="Pablo assets"></div>
+        <div class="empty-state" id="empty-state" hidden><h3>No assets match.</h3><p>Try a different flavor or clear the filters.</p><button type="button" id="clear-filters">Show all assets</button></div>
+        <p class="load-error" id="load-error" hidden>The asset index could not be loaded. <a href="assets/catalog.json">Open the index directly.</a></p>
+      </div>
+    </section>
+    <section class="studio-note wrap" aria-label="How to use this collection">
+      <h2>A source for every asset.</h2>
+      <p class="body-copy">New concepts are for visual review. Existing and legacy references retain their original artwork. Inspect the source before using an image for final packaging or a product specification.</p>
+    </section>
+  </main>
+  <footer class="studio-footer wrap"><a href="index.html">Pablo</a><span>Asset studio · For adults 21+</span><a href="assets/catalog.json" download="pablo-asset-catalog.json">Get the index</a></footer>
+  <dialog id="asset-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="dialog-close" type="button">Close</button>
+    <div class="dialog-layout">
+      <div class="dialog-media" id="dialog-media"></div>
+      <div class="dialog-copy">
+        <p class="eyebrow" id="dialog-kind"></p>
+        <h2 id="dialog-title"></h2>
+        <p class="asset-stage" id="dialog-status"></p>
+        <p class="body-copy" id="dialog-notes"></p>
+        <dl class="asset-facts" id="dialog-facts"></dl>
+        <div class="dialog-actions"><a class="button-yellow" id="dialog-download" download>Download asset</a><a class="button-plain" id="dialog-source" target="_blank" rel="noopener noreferrer">View source</a></div>
+        <p class="source-path" id="dialog-path"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-05T09:08:09+00:00",
+  "brief": {
+    "Live Resin": "Premium live resin.",
+    "Flavors": "Original flavors with a kiss of live resin, at a lower price point.",
+    "Expansion": "Live-resin gummies and infused prerolls in singles, two-packs and five-packs."
+  },
+  "assets": [
+    {
+      "id": "pbl-ref-flavors-aio-pineapple-marker",
+      "title": "Pineapple Marker · AIO",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "AIO",
+      "flavor": "Pineapple Marker",
+      "src": "assets/images/pablo_aio_pineapple_marker_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_aio_pineapple_marker_ny.jpeg",
+        "path": "assets/images/pablo_aio_pineapple_marker_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog. Historical launch notes flag this render for text/artifact review.",
+      "bytes": 89227,
+      "sha256": "2c3c82e0e93775da368d5300b69faf0536d824fda6cbb2f7ef865d672ca10356",
+      "width": 687,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-flavors-510-pineapple-marker",
+      "title": "Pineapple Marker · 510",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "510 cartridge",
+      "flavor": "Pineapple Marker",
+      "src": "assets/images/pablo_510_pineapple_marker_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_pineapple_marker_ny.jpeg",
+        "path": "assets/images/pablo_510_pineapple_marker_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 209562,
+      "sha256": "b5441fc769184e720cfe501b8befebaeb41afb4524fe5c8cfe3d5d28cc89d14e",
+      "width": 1200,
+      "height": 1788
+    },
+    {
+      "id": "pbl-ref-flavors-aio-sundae-grapes",
+      "title": "Sundae Grapes · AIO",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "AIO",
+      "flavor": "Sundae Grapes",
+      "src": "assets/images/pablo_aio_sundae_grapes_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_aio_sundae_grapes_ny.jpeg",
+        "path": "assets/images/pablo_aio_sundae_grapes_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog. The archive also uses 'Sunday Grape'; display name follows the visible Sundae Grapes pack artwork.",
+      "bytes": 86118,
+      "sha256": "a9265a09569bda6091146f7d318ac76ce844e207ef98432cfae8566083b05db4",
+      "width": 687,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-flavors-510-sundae-grapes",
+      "title": "Sundae Grapes · 510",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "510 cartridge",
+      "flavor": "Sundae Grapes",
+      "src": "assets/images/pablo_510_sunday_grapes_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_sunday_grapes_ny.jpeg",
+        "path": "assets/images/pablo_510_sunday_grapes_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog. The archive also uses 'Sunday Grape'; display name follows the visible Sundae Grapes pack artwork.",
+      "bytes": 207825,
+      "sha256": "adca125a24d4db45e1275879523b80e74aba553be688592b55d805e06590d0fd",
+      "width": 1200,
+      "height": 1790
+    },
+    {
+      "id": "pbl-ref-flavors-aio-terp-taxi",
+      "title": "Terp Taxi · AIO",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "AIO",
+      "flavor": "Terp Taxi",
+      "src": "assets/images/pablo_aio_terp_taxi_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_aio_terp_taxi_ny.jpeg",
+        "path": "assets/images/pablo_aio_terp_taxi_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 88162,
+      "sha256": "619c227c2137fa211655fb2703fa82e3f611e4dc0112179d9cf498041a50863d",
+      "width": 687,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-flavors-510-terp-taxi",
+      "title": "Terp Taxi · 510",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "510 cartridge",
+      "flavor": "Terp Taxi",
+      "src": "assets/images/pablo_510_terp_taxi_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_terp_taxi_ny.jpeg",
+        "path": "assets/images/pablo_510_terp_taxi_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 203907,
+      "sha256": "1607194e3ec5cb599382345efa0ac9571db024606cae08aad4f3c7b76f39e7b7",
+      "width": 1200,
+      "height": 1790
+    },
+    {
+      "id": "pbl-ref-flavors-aio-mangonada",
+      "title": "Mangonada · AIO",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "AIO",
+      "flavor": "Mangonada",
+      "src": "assets/images/pablo_aio_mangonada_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_aio_mangonada_ny.jpeg",
+        "path": "assets/images/pablo_aio_mangonada_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 84389,
+      "sha256": "7e19f0e48ce0ab23a791b2dd96327b6219c32f0df6249c9474e124c7527ae963",
+      "width": 687,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-flavors-510-mangonada",
+      "title": "Mangonada · 510",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "510 cartridge",
+      "flavor": "Mangonada",
+      "src": "assets/images/pablo_510_mangonada_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_mangonada_ny.jpeg",
+        "path": "assets/images/pablo_510_mangonada_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 202493,
+      "sha256": "c82086a67c8f40ddaa43a91e42f514818b3e6f58b8353bf85d9aff9c6bdeaddc",
+      "width": 1200,
+      "height": 1790
+    },
+    {
+      "id": "pbl-ref-flavors-aio-marmalade",
+      "title": "Marmalade · AIO",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "AIO",
+      "flavor": "Marmalade",
+      "src": "assets/images/pablo_aio_marmalade_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_aio_marmalade_ny.jpeg",
+        "path": "assets/images/pablo_aio_marmalade_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 85613,
+      "sha256": "23adad54c9b511bdb5571d4fc5b4366a2c35c89c697da809963c6b3ad6281769",
+      "width": 687,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-flavors-510-marmalade",
+      "title": "Marmalade · 510",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "510 cartridge",
+      "flavor": "Marmalade",
+      "src": "assets/images/pablo_510_marmalade_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_marmalade_ny.jpeg",
+        "path": "assets/images/pablo_510_marmalade_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 212137,
+      "sha256": "4f3c7ae68ca06a3fb1a41e21d1aef5f7d4dcdadc1e3eb1617795701b07ec130b",
+      "width": 1200,
+      "height": 1790
+    },
+    {
+      "id": "pbl-ref-flavors-aio-pie-face",
+      "title": "Pie Face · AIO",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "AIO",
+      "flavor": "Pie Face",
+      "src": "assets/images/pablo_aio_pie_face_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_aio_pie_face_ny.jpeg",
+        "path": "assets/images/pablo_aio_pie_face_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 86770,
+      "sha256": "09afa71ad6aa995b88f1f3b3cc2fb74f6dfbd2ad8889085741511ede367db0d5",
+      "width": 687,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-flavors-510-pie-face",
+      "title": "Pie Face · 510",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "510 cartridge",
+      "flavor": "Pie Face",
+      "src": "assets/images/pablo_510_pie_face_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_pie_face_ny.jpeg",
+        "path": "assets/images/pablo_510_pie_face_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 202698,
+      "sha256": "bba93dd2342296d73e36d738791e08f47e0b5b7b4df65406e938671001d28462",
+      "width": 1200,
+      "height": 1790
+    },
+    {
+      "id": "pbl-ref-flavors-aio-watermelon-gusher",
+      "title": "Watermelon Gusher · AIO",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "AIO",
+      "flavor": "Watermelon Gusher",
+      "src": "assets/images/pablo_aio_watermelon_gusher_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_aio_watermelon_gusher_ny.jpeg",
+        "path": "assets/images/pablo_aio_watermelon_gusher_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 85592,
+      "sha256": "9c8da2bea78e1ad6370aa1edece1c077d9c85cdb711e06d3c847d3c786ed49f5",
+      "width": 687,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-flavors-510-watermelon-gusher",
+      "title": "Watermelon Gusher · 510",
+      "kind": "Packshot",
+      "line": "Flavors",
+      "format": "510 cartridge",
+      "flavor": "Watermelon Gusher",
+      "src": "assets/images/pablo_510_watermelon_gusher_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_watermelon_gusher_ny.jpeg",
+        "path": "assets/images/pablo_510_watermelon_gusher_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 206865,
+      "sha256": "a4d1869c5863a3c05a6a0b655fcdedf0c6a2b886224fae5c2684de772b78e0fa",
+      "width": 1200,
+      "height": 1790
+    },
+    {
+      "id": "pbl-ref-live-resin-aio-sour-diesel",
+      "title": "Sour Diesel · AIO",
+      "kind": "Packshot",
+      "line": "Live Resin",
+      "format": "AIO",
+      "flavor": "Sour Diesel",
+      "src": "assets/images/pablo_aio_live_resin_sour_diesel_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_aio_live_resin_sour_diesel_ny.jpeg",
+        "path": "assets/images/pablo_aio_live_resin_sour_diesel_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 88651,
+      "sha256": "495c426a18f840de1821acb7556c7cd5aba5f24c774845ea24714eb19a8a3a41",
+      "width": 687,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-live-resin-510-sour-diesel",
+      "title": "Sour Diesel · 510 cartridge",
+      "kind": "Packshot",
+      "line": "Live Resin",
+      "format": "510 cartridge",
+      "flavor": "Sour Diesel",
+      "src": "assets/images/pablo_510_live_resin_sour_diesel_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_live_resin_sour_diesel_ny.jpeg",
+        "path": "assets/images/pablo_510_live_resin_sour_diesel_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 192962,
+      "sha256": "b034f35c8084853f9cab26d86d9ab454dff38320fab759f726fb0cf06e679a0c",
+      "width": 1200,
+      "height": 1790
+    },
+    {
+      "id": "pbl-ref-live-resin-concentrate-sour-diesel",
+      "title": "Sour Diesel · Concentrate",
+      "kind": "Packshot",
+      "line": "Live Resin",
+      "format": "Concentrate",
+      "flavor": "Sour Diesel",
+      "src": "assets/images/pablo_concentrate_live_resin_sour_diesel_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_concentrate_live_resin_sour_diesel_ny.jpeg",
+        "path": "assets/images/pablo_concentrate_live_resin_sour_diesel_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 116788,
+      "sha256": "c9fa473982685ae5965d2749762fee8a9a50d421da0bc4ccb13915db2ea3d50d",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-live-resin-aio-runtz",
+      "title": "Runtz · AIO",
+      "kind": "Packshot",
+      "line": "Live Resin",
+      "format": "AIO",
+      "flavor": "Runtz",
+      "src": "assets/images/pablo_aio_live_resin_runtz_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_aio_live_resin_runtz_ny.jpeg",
+        "path": "assets/images/pablo_aio_live_resin_runtz_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 96257,
+      "sha256": "2dac8440c58ba82e003b75059100d894be436d43baab17ebf774b9bb2d2bed32",
+      "width": 687,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-live-resin-510-runtz",
+      "title": "Runtz · 510 cartridge",
+      "kind": "Packshot",
+      "line": "Live Resin",
+      "format": "510 cartridge",
+      "flavor": "Runtz",
+      "src": "assets/images/pablo_510_live_resin_runtz_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_live_resin_runtz_ny.jpeg",
+        "path": "assets/images/pablo_510_live_resin_runtz_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 215679,
+      "sha256": "d330702f8f8e21481f035c8fe014c0bc9d0d9eb78d2bfbb3971fbb707c0eac82",
+      "width": 1200,
+      "height": 1790
+    },
+    {
+      "id": "pbl-ref-live-resin-concentrate-runtz",
+      "title": "Runtz · Concentrate",
+      "kind": "Packshot",
+      "line": "Live Resin",
+      "format": "Concentrate",
+      "flavor": "Runtz",
+      "src": "assets/images/pablo_concentrate_live_resin_runtz_ny.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_concentrate_live_resin_runtz_ny.jpeg",
+        "path": "assets/images/pablo_concentrate_live_resin_runtz_ny.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing NY-labeled packaging render, retained as a visual reference. Artwork wording and product specifications are not re-approved by this catalog.",
+      "bytes": 114274,
+      "sha256": "7e12ae80b2e6fc047b66fd1b9b960c9c16a43982af17a7f9d06867e31b8bbdf1",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "pbl-ref-badge-pineapple-marker",
+      "title": "Pineapple Marker badge",
+      "kind": "Artwork",
+      "line": "Flavors",
+      "format": "Flavor badge",
+      "flavor": "Pineapple Marker",
+      "src": "assets/images/badges/badge_pineapple_marker.png",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/badges/badge_pineapple_marker.png",
+        "path": "assets/images/badges/badge_pineapple_marker.png",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Extracted flavor badge. The existing archive has color and naming differences; verify against the selected packaging before reuse.",
+      "bytes": 243225,
+      "sha256": "1ef1917ab175c83c870e9bcb5f797ef26ecba13830acd6360c9884e24313a53c",
+      "width": 1163,
+      "height": 195
+    },
+    {
+      "id": "pbl-ref-badge-sundae-grapes",
+      "title": "Sundae Grapes badge",
+      "kind": "Artwork",
+      "line": "Flavors",
+      "format": "Flavor badge",
+      "flavor": "Sundae Grapes",
+      "src": "assets/images/badges/badge_sundae_grapes.png",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/badges/badge_sundae_grapes.png",
+        "path": "assets/images/badges/badge_sundae_grapes.png",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Extracted flavor badge. The existing archive has color and naming differences; verify against the selected packaging before reuse.",
+      "bytes": 168558,
+      "sha256": "97861698b75b21609470a5c8233cef7f2cd3fc6b263e31603ce6550204bd5277",
+      "width": 1163,
+      "height": 195
+    },
+    {
+      "id": "pbl-ref-badge-terp-taxi",
+      "title": "Terp Taxi badge",
+      "kind": "Artwork",
+      "line": "Flavors",
+      "format": "Flavor badge",
+      "flavor": "Terp Taxi",
+      "src": "assets/images/badges/badge_terp_taxi.png",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/badges/badge_terp_taxi.png",
+        "path": "assets/images/badges/badge_terp_taxi.png",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Extracted flavor badge. The existing archive has color and naming differences; verify against the selected packaging before reuse.",
+      "bytes": 112349,
+      "sha256": "9fdf659bd04c9aecc985a068207dc9109af9ccba1ff5b10f5dfef7dbb07e99e6",
+      "width": 1163,
+      "height": 195
+    },
+    {
+      "id": "pbl-ref-badge-mangonada",
+      "title": "Mangonada badge",
+      "kind": "Artwork",
+      "line": "Flavors",
+      "format": "Flavor badge",
+      "flavor": "Mangonada",
+      "src": "assets/images/badges/badge_mangonada.png",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/badges/badge_mangonada.png",
+        "path": "assets/images/badges/badge_mangonada.png",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Extracted flavor badge. The existing archive has color and naming differences; verify against the selected packaging before reuse.",
+      "bytes": 195892,
+      "sha256": "804e2302ef033e4742866db1e483c381989fa999b97bdb084c0cd0af309e48c4",
+      "width": 1163,
+      "height": 195
+    },
+    {
+      "id": "pbl-ref-badge-marmalade",
+      "title": "Marmalade badge",
+      "kind": "Artwork",
+      "line": "Flavors",
+      "format": "Flavor badge",
+      "flavor": "Marmalade",
+      "src": "assets/images/badges/badge_marmalade.png",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/badges/badge_marmalade.png",
+        "path": "assets/images/badges/badge_marmalade.png",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Extracted flavor badge. The existing archive has color and naming differences; verify against the selected packaging before reuse.",
+      "bytes": 279201,
+      "sha256": "fe1c0bf52680cea5de5e7aa74ac128211fe4e5e5d9f645e98dbace1cae06fe71",
+      "width": 1163,
+      "height": 195
+    },
+    {
+      "id": "pbl-ref-badge-pie-face",
+      "title": "Pie Face badge",
+      "kind": "Artwork",
+      "line": "Flavors",
+      "format": "Flavor badge",
+      "flavor": "Pie Face",
+      "src": "assets/images/badges/badge_pie_face.png",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/badges/badge_pie_face.png",
+        "path": "assets/images/badges/badge_pie_face.png",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Extracted flavor badge. The existing archive has color and naming differences; verify against the selected packaging before reuse.",
+      "bytes": 121515,
+      "sha256": "8888f53d08016f277768180a40327f77c338bcc0409588ea22ddfd33c13608ff",
+      "width": 1163,
+      "height": 195
+    },
+    {
+      "id": "pbl-ref-badge-watermelon-gusher",
+      "title": "Watermelon Gusher badge",
+      "kind": "Artwork",
+      "line": "Flavors",
+      "format": "Flavor badge",
+      "flavor": "Watermelon Gusher",
+      "src": "assets/images/badges/badge_watermelon_gusher.png",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/badges/badge_watermelon_gusher.png",
+        "path": "assets/images/badges/badge_watermelon_gusher.png",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Extracted flavor badge. The existing archive has color and naming differences; verify against the selected packaging before reuse.",
+      "bytes": 155555,
+      "sha256": "d9a1cf14312b616a43b4513169d1ad0bed4fa7010a8504cbf19467c93e47774e",
+      "width": 1163,
+      "height": 196
+    },
+    {
+      "id": "pbl-ref-logo-vector",
+      "title": "Pablo brush wordmark",
+      "kind": "Logo",
+      "line": "Brand",
+      "format": "SVG",
+      "flavor": "",
+      "src": "assets/images/pablo-logo.svg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo-logo.svg",
+        "path": "assets/images/pablo-logo.svg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Original white vector wordmark. Use this source artwork for brand applications.",
+      "bytes": 290051,
+      "sha256": "a6d46146a944fe9c9eee98010737e2f2251ba1fb743cffe3e75d580dfdb1e6af",
+      "width": 739,
+      "height": 449
+    },
+    {
+      "id": "pbl-ref-logo-transparent",
+      "title": "Pablo white wordmark",
+      "kind": "Logo",
+      "line": "Brand",
+      "format": "PNG",
+      "flavor": "",
+      "src": "assets/images/pablo-logo-white.png",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo-logo-white.png",
+        "path": "assets/images/pablo-logo-white.png",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing raster wordmark. Prefer the vector source when scaling.",
+      "bytes": 114315,
+      "sha256": "9817bc4280c45bc0b827347dc54b4bf7555ea1dca12e3cbb0e9a7f2b46494d71",
+      "width": 3020,
+      "height": 1578
+    },
+    {
+      "id": "pbl-ref-510-motion",
+      "title": "510 rotating study",
+      "kind": "Motion",
+      "line": "Live Resin",
+      "format": "MP4",
+      "flavor": "",
+      "src": "assets/images/pablo_510_rotating.mp4",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/pablo_510_rotating.mp4",
+        "path": "assets/images/pablo_510_rotating.mp4",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "existing reference",
+      "notes": "Existing short motion study used on the earlier Live Resin page. Inspect geometry and label consistency before reuse.",
+      "bytes": 693185,
+      "sha256": "e4960464d7dbe99ec7764da3dfe962a9a0875af6de64a59e071af4ee95211296"
+    },
+    {
+      "id": "pbl-ref-preroll-pineapple",
+      "title": "Pineapple Marker preroll artwork",
+      "kind": "Artwork",
+      "line": "Archive",
+      "format": "Prerolls",
+      "flavor": "Pineapple Marker",
+      "src": "assets/images/brandbook_p15_img1_339x729.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/brandbook_p15_img1_339x729.jpeg",
+        "path": "assets/images/brandbook_p15_img1_339x729.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "legacy reference",
+      "notes": "Original brand-book extract, page 15. Legacy Nectar wording and pack specifications; a design reference for the new live-resin-infused range, not current packaging.",
+      "bytes": 31657,
+      "sha256": "352e1d43537b6d4860e493aed22e20e74c2072857d517a3ed00ea2fe3e4d69cc",
+      "width": 318,
+      "height": 683
+    },
+    {
+      "id": "pbl-ref-brand-flavor-sheet",
+      "title": "Original flavor identity sheet",
+      "kind": "Artwork",
+      "line": "Archive",
+      "format": "Brand book",
+      "flavor": "",
+      "src": "assets/images/brandbook_p16_img1_3656x2366.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/brandbook_p16_img1_3656x2366.jpeg",
+        "path": "assets/images/brandbook_p16_img1_3656x2366.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "legacy reference",
+      "notes": "Original brand-book extract, page 16. Preserved for visual provenance; historical copy and classifications require current-product review.",
+      "bytes": 386782,
+      "sha256": "ce29bd35ce388deee902dd80d48f97851f011f66212a8af6830863bc674e35ec",
+      "width": 3656,
+      "height": 2366
+    },
+    {
+      "id": "pbl-ref-product-family",
+      "title": "Original Pablo product family",
+      "kind": "Composition",
+      "line": "Archive",
+      "format": "Brand book",
+      "flavor": "",
+      "src": "assets/images/brandbook_p3_img1_3656x2366.jpeg",
+      "source": {
+        "label": "Pablo source repository",
+        "url": "https://github.com/MeadowMakerAi/buypablo-site/blob/18c68ce80a8dede673b9c817d10ccdb488a8ea06/assets/images/brandbook_p3_img1_3656x2366.jpeg",
+        "path": "assets/images/brandbook_p3_img1_3656x2366.jpeg",
+        "revision": "18c68ce80a8dede673b9c817d10ccdb488a8ea06"
+      },
+      "status": "legacy reference",
+      "notes": "Original brand-book composition. Existing imagery includes legacy product language and is retained as a visual reference only.",
+      "bytes": 320081,
+      "sha256": "ed58e8948850238e88ce60eebc5c530741791e1dd34c3a6a965a1c52e3c848a1",
+      "width": 3656,
+      "height": 2366
+    },
+    {
+      "id": "pbl-source-live-resin-510-front",
+      "title": "Live Resin · 510 front",
+      "kind": "Print artwork",
+      "line": "Live Resin",
+      "format": "510 cartridge · front panel",
+      "flavor": "",
+      "src": "assets/studio/source-live-resin-510-front.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/source-live-resin-510-front.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 1,
+        "panel": "front",
+        "method": "Original artwork OCG enabled; technical OCGs disabled; original panel cropped and rotated upright. No generation, repainting, typesetting, or stretch.",
+        "renderDpi": 288,
+        "panelSizeMm": {
+          "width": 76.2,
+          "height": 146.05
+        }
+      },
+      "status": "source artwork",
+      "notes": "Direct original artwork with technical layers disabled; earlier vendor proof, final production revision not established.",
+      "bytes": 55114,
+      "sha256": "23c400032b7f90fce792739ebce83c98b2effa9879090450364d05508a9a1d25",
+      "width": 864,
+      "height": 1656,
+      "variants": {
+        "png": {
+          "src": "assets/studio/source-live-resin-510-front.png",
+          "bytes": 106878,
+          "sha256": "8978b813e2408b4a85768d7cd55b67483722f69ba6e6f045061c6d1df199147c",
+          "width": 864,
+          "height": 1656
+        }
+      }
+    },
+    {
+      "id": "pbl-source-flavors-pineapple-marker-510-front",
+      "title": "Pineapple Marker · 510 front",
+      "kind": "Print artwork",
+      "line": "Flavors",
+      "format": "510 cartridge · front panel",
+      "flavor": "Pineapple Marker",
+      "src": "assets/studio/source-flavors-pineapple-marker-510-front.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/source-flavors-pineapple-marker-510-front.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 2,
+        "panel": "front",
+        "method": "Original artwork OCG enabled; technical OCGs disabled; original panel cropped and rotated upright. No generation, repainting, typesetting, or stretch.",
+        "renderDpi": 288,
+        "panelSizeMm": {
+          "width": 76.2,
+          "height": 146.05
+        }
+      },
+      "status": "source artwork",
+      "notes": "Direct original artwork with technical layers disabled; earlier vendor proof, final production revision not established.",
+      "bytes": 84410,
+      "sha256": "53fca1704a42ef5c339cba89c7090c4585ab22c6b0c68ce1f52fd0bab9d98c71",
+      "width": 864,
+      "height": 1656,
+      "variants": {
+        "png": {
+          "src": "assets/studio/source-flavors-pineapple-marker-510-front.png",
+          "bytes": 148511,
+          "sha256": "c1f0ed452d3650ebaa48e27e7d03f0aa1500f66853ff8e087e1fa771336d8ebc",
+          "width": 864,
+          "height": 1656
+        }
+      }
+    },
+    {
+      "id": "pbl-source-flavors-sunday-grapes-510-front",
+      "title": "Sunday Grapes · 510 front (source spelling)",
+      "kind": "Print artwork",
+      "line": "Flavors",
+      "format": "510 cartridge · front panel",
+      "flavor": "Sunday Grapes",
+      "src": "assets/studio/source-flavors-sunday-grapes-510-front.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/source-flavors-sunday-grapes-510-front.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 3,
+        "panel": "front",
+        "method": "Original artwork OCG enabled; technical OCGs disabled; original panel cropped and rotated upright. No generation, repainting, typesetting, or stretch.",
+        "renderDpi": 288,
+        "panelSizeMm": {
+          "width": 76.2,
+          "height": 146.05
+        },
+        "artworkFlavor": "Sunday Grapes",
+        "currentProductName": "Sundae Grapes"
+      },
+      "status": "source artwork",
+      "notes": "Direct original artwork with technical layers disabled; earlier vendor proof, final production revision not established.",
+      "bytes": 67122,
+      "sha256": "47bd4d621c8376ae66f06ad9aad3a8fa04e23c967442c6362647d2e6c9dd5737",
+      "width": 864,
+      "height": 1656,
+      "variants": {
+        "png": {
+          "src": "assets/studio/source-flavors-sunday-grapes-510-front.png",
+          "bytes": 127115,
+          "sha256": "cb25b4500d34457ecea121f2f1caf2968ffbba4269f874dde68ac1f9e769668d",
+          "width": 864,
+          "height": 1656
+        }
+      }
+    },
+    {
+      "id": "pbl-source-flavors-terp-taxi-510-front",
+      "title": "Terp Taxi · 510 front",
+      "kind": "Print artwork",
+      "line": "Flavors",
+      "format": "510 cartridge · front panel",
+      "flavor": "Terp Taxi",
+      "src": "assets/studio/source-flavors-terp-taxi-510-front.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/source-flavors-terp-taxi-510-front.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 4,
+        "panel": "front",
+        "method": "Original artwork OCG enabled; technical OCGs disabled; original panel cropped and rotated upright. No generation, repainting, typesetting, or stretch.",
+        "renderDpi": 288,
+        "panelSizeMm": {
+          "width": 76.2,
+          "height": 146.05
+        }
+      },
+      "status": "source artwork",
+      "notes": "Direct original artwork with technical layers disabled; earlier vendor proof, final production revision not established.",
+      "bytes": 60226,
+      "sha256": "9bac65f932f52a30daf8c981564da1b72b822d708d4cd01f3ab9c6bdfb4d420f",
+      "width": 864,
+      "height": 1656,
+      "variants": {
+        "png": {
+          "src": "assets/studio/source-flavors-terp-taxi-510-front.png",
+          "bytes": 116470,
+          "sha256": "b6851744b097f51f5f9da319a5463e31283bf57de720eecfec00ec7947c483fe",
+          "width": 864,
+          "height": 1656
+        }
+      }
+    },
+    {
+      "id": "pbl-source-flavors-mangonada-510-front",
+      "title": "Mangonada · 510 front",
+      "kind": "Print artwork",
+      "line": "Flavors",
+      "format": "510 cartridge · front panel",
+      "flavor": "Mangonada",
+      "src": "assets/studio/source-flavors-mangonada-510-front.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/source-flavors-mangonada-510-front.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 5,
+        "panel": "front",
+        "method": "Original artwork OCG enabled; technical OCGs disabled; original panel cropped and rotated upright. No generation, repainting, typesetting, or stretch.",
+        "renderDpi": 288,
+        "panelSizeMm": {
+          "width": 76.2,
+          "height": 146.05
+        }
+      },
+      "status": "source artwork",
+      "notes": "Direct original artwork with technical layers disabled; earlier vendor proof, final production revision not established.",
+      "bytes": 139612,
+      "sha256": "9baa7625c902e945572a98099a4b24acf9c7e4796742c61274c4390cba9bca79",
+      "width": 864,
+      "height": 1656,
+      "variants": {
+        "png": {
+          "src": "assets/studio/source-flavors-mangonada-510-front.png",
+          "bytes": 197550,
+          "sha256": "bff2eefa483dca31ba273cd1e5dda1c4d7b9eae18f12162c2a1ed73425a900c4",
+          "width": 864,
+          "height": 1656
+        }
+      }
+    },
+    {
+      "id": "pbl-source-flavors-marmalade-510-front",
+      "title": "Marmalade · 510 front",
+      "kind": "Print artwork",
+      "line": "Flavors",
+      "format": "510 cartridge · front panel",
+      "flavor": "Marmalade",
+      "src": "assets/studio/source-flavors-marmalade-510-front.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/source-flavors-marmalade-510-front.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 6,
+        "panel": "front",
+        "method": "Original artwork OCG enabled; technical OCGs disabled; original panel cropped and rotated upright. No generation, repainting, typesetting, or stretch.",
+        "renderDpi": 288,
+        "panelSizeMm": {
+          "width": 76.2,
+          "height": 146.05
+        }
+      },
+      "status": "source artwork",
+      "notes": "Direct original artwork with technical layers disabled; earlier vendor proof, final production revision not established.",
+      "bytes": 84066,
+      "sha256": "fd28f8f8c65845484db0fac18da858e293501ff3e0e31b2baf05cb71ca20e8a3",
+      "width": 864,
+      "height": 1656,
+      "variants": {
+        "png": {
+          "src": "assets/studio/source-flavors-marmalade-510-front.png",
+          "bytes": 146719,
+          "sha256": "9ce2ffc308133b28506d32056edce99ca4b37efe3107391e2677726d854c4356",
+          "width": 864,
+          "height": 1656
+        }
+      }
+    },
+    {
+      "id": "pbl-source-flavors-pie-face-510-front",
+      "title": "Pie Face · 510 front",
+      "kind": "Print artwork",
+      "line": "Flavors",
+      "format": "510 cartridge · front panel",
+      "flavor": "Pie Face",
+      "src": "assets/studio/source-flavors-pie-face-510-front.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/source-flavors-pie-face-510-front.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 7,
+        "panel": "front",
+        "method": "Original artwork OCG enabled; technical OCGs disabled; original panel cropped and rotated upright. No generation, repainting, typesetting, or stretch.",
+        "renderDpi": 288,
+        "panelSizeMm": {
+          "width": 76.2,
+          "height": 146.05
+        }
+      },
+      "status": "source artwork",
+      "notes": "Direct original artwork with technical layers disabled; earlier vendor proof, final production revision not established.",
+      "bytes": 62468,
+      "sha256": "07c008f3f78d9ef6ed857eb0c6218426fdd5487df478d4ba10818304cb017da0",
+      "width": 864,
+      "height": 1656,
+      "variants": {
+        "png": {
+          "src": "assets/studio/source-flavors-pie-face-510-front.png",
+          "bytes": 120602,
+          "sha256": "026e65ea3aa5e92151c880eca2abd069af66b002808dd457f34ed570f1568ed4",
+          "width": 864,
+          "height": 1656
+        }
+      }
+    },
+    {
+      "id": "pbl-source-flavors-watermelon-gusher-510-front",
+      "title": "Watermelon Gusher · 510 front",
+      "kind": "Print artwork",
+      "line": "Flavors",
+      "format": "510 cartridge · front panel",
+      "flavor": "Watermelon Gusher",
+      "src": "assets/studio/source-flavors-watermelon-gusher-510-front.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/source-flavors-watermelon-gusher-510-front.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 8,
+        "panel": "front",
+        "method": "Original artwork OCG enabled; technical OCGs disabled; original panel cropped and rotated upright. No generation, repainting, typesetting, or stretch.",
+        "renderDpi": 288,
+        "panelSizeMm": {
+          "width": 76.2,
+          "height": 146.05
+        }
+      },
+      "status": "source artwork",
+      "notes": "Direct original artwork with technical layers disabled; earlier vendor proof, final production revision not established.",
+      "bytes": 85166,
+      "sha256": "6bb30d8de74ab827d7ce6fb57f810e7954dbec35499fd60d4e5d1f5fd1bed475",
+      "width": 864,
+      "height": 1656,
+      "variants": {
+        "png": {
+          "src": "assets/studio/source-flavors-watermelon-gusher-510-front.png",
+          "bytes": 145296,
+          "sha256": "b477e4005d12b3c805001b6d143047e7b4321e5700848e64f78335ad51e0e025",
+          "width": 864,
+          "height": 1656
+        }
+      }
+    },
+    {
+      "id": "pbl-source-live-resin-510-back",
+      "title": "Live Resin · 510 back",
+      "kind": "Print artwork",
+      "line": "Live Resin",
+      "format": "510 cartridge · back panel",
+      "flavor": "",
+      "src": "assets/studio/source-live-resin-510-back.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/source-live-resin-510-back.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 1,
+        "panel": "back",
+        "method": "Original artwork OCG enabled; technical OCGs disabled; original panel cropped and rotated upright. No generation, repainting, typesetting, or stretch.",
+        "renderDpi": 288,
+        "panelSizeMm": {
+          "width": 76.2,
+          "height": 146.05
+        }
+      },
+      "status": "source artwork",
+      "notes": "Direct original artwork with technical layers disabled; earlier vendor proof, final production revision not established.",
+      "bytes": 33568,
+      "sha256": "6fa32ec1a928701bc3b61df488e0b3fd45a1e005207d1db60d5727f556e67386",
+      "width": 864,
+      "height": 1656,
+      "variants": {
+        "png": {
+          "src": "assets/studio/source-live-resin-510-back.png",
+          "bytes": 70060,
+          "sha256": "b1e7f10a5510052d845f754f3dfa359edef0dc08ea6032850e933e999c32cd99",
+          "width": 864,
+          "height": 1656
+        }
+      }
+    },
+    {
+      "id": "pbl-concept-live-resin-510-cutout",
+      "title": "Live Resin · 510 transparent visualization",
+      "kind": "Product visualization",
+      "line": "Live Resin",
+      "format": "510 cartridge · pouch visualization",
+      "flavor": "",
+      "src": "assets/studio/live-resin-510-cutout.webp",
+      "source": {
+        "label": "Pablo NY vendor proof · March 24 2026",
+        "path": "assets/studio/live-resin-510-source.png",
+        "document": "Job J072638 Proof 72638 - Pablo NY 3x5.75 PROOF.pdf",
+        "documentSha256": "04624aab0c4d7aad96b947b4365d7faff4a84781da5394eb036a31ba72536136",
+        "proofDate": "2026-03-24",
+        "page": 1,
+        "panel": "front",
+        "artworkAssetId": "pbl-source-live-resin-510-front"
+      },
+      "status": "new concept",
+      "notes": "Material and depth are generated. Layout and typography follow the original March 24 print proof; this visualization does not establish production approval. Transparent background.",
+      "width": 906,
+      "height": 1736,
+      "bytes": 166914,
+      "sha256": "b611be7b89f9549dbda78ffc6eedd963fa83a50418a390ab0e30a6542678f71c",
+      "transparent": true,
+      "variants": {
+        "webp600": {
+          "src": "assets/studio/live-resin-510-cutout-600.webp",
+          "width": 600,
+          "height": 1150,
+          "bytes": 80888,
+          "sha256": "e4a880bd67170fb4dd470df7d1ebb89d194ee128605555e56abc988aec069da3",
+          "transparent": true
+        }
+      }
+    }
+  ]
+}
