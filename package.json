@@ -1,0 +1,13 @@
+{
+  "name": "pablo-site-preview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pablo static website and indexed asset studio",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

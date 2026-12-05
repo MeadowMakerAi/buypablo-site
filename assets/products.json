@@ -1,0 +1,211 @@
+{
+  "flavors": [
+    {
+      "id": "pineapple-marker",
+      "name": "Pineapple Marker",
+      "accent": "#EE3680",
+      "description": "Original flavor with a kiss of live resin.",
+      "images": {
+        "aio": {
+          "src": "assets/images/pablo_aio_pineapple_marker_ny.jpeg",
+          "width": 687,
+          "height": 1024,
+          "alt": "Pablo Flavors Pineapple Marker all-in-one packaging"
+        },
+        "cart": {
+          "src": "assets/images/pablo_510_pineapple_marker_ny.jpeg",
+          "width": 1200,
+          "height": 1788,
+          "alt": "Pablo Flavors Pineapple Marker 510 cartridge packaging"
+        }
+      }
+    },
+    {
+      "id": "sundae-grapes",
+      "name": "Sundae Grapes",
+      "accent": "#81288E",
+      "description": "Original flavor with a kiss of live resin.",
+      "images": {
+        "aio": {
+          "src": "assets/images/pablo_aio_sundae_grapes_ny.jpeg",
+          "width": 687,
+          "height": 1024,
+          "alt": "Pablo Flavors Sundae Grapes all-in-one packaging"
+        },
+        "cart": {
+          "src": "assets/images/pablo_510_sunday_grapes_ny.jpeg",
+          "width": 1200,
+          "height": 1790,
+          "alt": "Pablo Flavors Sundae Grapes 510 cartridge packaging"
+        }
+      }
+    },
+    {
+      "id": "terp-taxi",
+      "name": "Terp Taxi",
+      "accent": "#FDAA00",
+      "description": "Original flavor with a kiss of live resin.",
+      "images": {
+        "aio": {
+          "src": "assets/images/pablo_aio_terp_taxi_ny.jpeg",
+          "width": 687,
+          "height": 1024,
+          "alt": "Pablo Flavors Terp Taxi all-in-one packaging"
+        },
+        "cart": {
+          "src": "assets/images/pablo_510_terp_taxi_ny.jpeg",
+          "width": 1200,
+          "height": 1790,
+          "alt": "Pablo Flavors Terp Taxi 510 cartridge packaging"
+        }
+      }
+    },
+    {
+      "id": "watermelon-gusher",
+      "name": "Watermelon Gusher",
+      "accent": "#E80029",
+      "description": "Original flavor with a kiss of live resin.",
+      "images": {
+        "aio": {
+          "src": "assets/images/pablo_aio_watermelon_gusher_ny.jpeg",
+          "width": 687,
+          "height": 1024,
+          "alt": "Pablo Flavors Watermelon Gusher all-in-one packaging"
+        },
+        "cart": {
+          "src": "assets/images/pablo_510_watermelon_gusher_ny.jpeg",
+          "width": 1200,
+          "height": 1790,
+          "alt": "Pablo Flavors Watermelon Gusher 510 cartridge packaging"
+        }
+      }
+    },
+    {
+      "id": "marmalade",
+      "name": "Marmalade",
+      "accent": "#FCA311",
+      "description": "Original flavor with a kiss of live resin.",
+      "images": {
+        "aio": {
+          "src": "assets/images/pablo_aio_marmalade_ny.jpeg",
+          "width": 687,
+          "height": 1024,
+          "alt": "Pablo Flavors Marmalade all-in-one packaging"
+        },
+        "cart": {
+          "src": "assets/images/pablo_510_marmalade_ny.jpeg",
+          "width": 1200,
+          "height": 1790,
+          "alt": "Pablo Flavors Marmalade 510 cartridge packaging"
+        }
+      }
+    },
+    {
+      "id": "mangonada",
+      "name": "Mangonada",
+      "accent": "#FDB829",
+      "description": "Original flavor with a kiss of live resin.",
+      "images": {
+        "aio": {
+          "src": "assets/images/pablo_aio_mangonada_ny.jpeg",
+          "width": 687,
+          "height": 1024,
+          "alt": "Pablo Flavors Mangonada all-in-one packaging"
+        },
+        "cart": {
+          "src": "assets/images/pablo_510_mangonada_ny.jpeg",
+          "width": 1200,
+          "height": 1790,
+          "alt": "Pablo Flavors Mangonada 510 cartridge packaging"
+        }
+      }
+    },
+    {
+      "id": "pie-face",
+      "name": "Pie Face",
+      "accent": "#189849",
+      "description": "Original flavor with a kiss of live resin.",
+      "images": {
+        "aio": {
+          "src": "assets/images/pablo_aio_pie_face_ny.jpeg",
+          "width": 687,
+          "height": 1024,
+          "alt": "Pablo Flavors Pie Face all-in-one packaging"
+        },
+        "cart": {
+          "src": "assets/images/pablo_510_pie_face_ny.jpeg",
+          "width": 1200,
+          "height": 1790,
+          "alt": "Pablo Flavors Pie Face 510 cartridge packaging"
+        }
+      }
+    }
+  ],
+  "liveResin": [
+    {
+      "id": "sour-diesel",
+      "name": "Sour Diesel",
+      "description": "Pungent diesel aroma with a citrus-forward profile.",
+      "images": {
+        "aio": {
+          "src": "assets/images/pablo_aio_live_resin_sour_diesel_ny.jpeg",
+          "width": 687,
+          "height": 1024,
+          "alt": "Pablo Live Resin Sour Diesel all-in-one packaging"
+        },
+        "cart": {
+          "src": "assets/images/pablo_510_live_resin_sour_diesel_ny.jpeg",
+          "width": 1200,
+          "height": 1790,
+          "alt": "Pablo Live Resin Sour Diesel 510 cartridge packaging"
+        },
+        "concentrate": {
+          "src": "assets/images/pablo_concentrate_live_resin_sour_diesel_ny.jpeg",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Pablo Live Resin Sour Diesel concentrate packaging"
+        }
+      }
+    },
+    {
+      "id": "runtz",
+      "name": "Runtz",
+      "description": "Candy-sweet flavor, fruity notes and a creamy finish.",
+      "images": {
+        "aio": {
+          "src": "assets/images/pablo_aio_live_resin_runtz_ny.jpeg",
+          "width": 687,
+          "height": 1024,
+          "alt": "Pablo Live Resin Runtz all-in-one packaging"
+        },
+        "cart": {
+          "src": "assets/images/pablo_510_live_resin_runtz_ny.jpeg",
+          "width": 1200,
+          "height": 1790,
+          "alt": "Pablo Live Resin Runtz 510 cartridge packaging"
+        },
+        "concentrate": {
+          "src": "assets/images/pablo_concentrate_live_resin_runtz_ny.jpeg",
+          "width": 1024,
+          "height": 1024,
+          "alt": "Pablo Live Resin Runtz concentrate packaging"
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "schemaVersion": 1,
+    "purpose": "Canonical frontend product selector data.",
+    "sources": {
+      "repository": "MeadowMakerAi/buypablo-site",
+      "baseCommit": "18c68ce80a8dede673b9c817d10ccdb488a8ea06",
+      "flavorAccents": "tools/brand_config.py",
+      "flavorDisplayNames": "Existing NY product artwork; Sundae Grapes is the display name. The historical Sunday Grape config key and sunday_grapes file name are retained at their source.",
+      "flavorDescription": "User-confirmed positioning: original flavors with a kiss of live resin.",
+      "liveResinDescriptions": "Sensory wording from live-resin.html; classifications and effects omitted.",
+      "images": "Existing assets/images/*_ny.jpeg files. Dimensions read from the source files.",
+      "flavorNotes": "Omitted because individual flavor tasting notes are not stated in the existing HTML."
+    },
+    "artworkStatus": "Existing repository artwork is retained as a visual reference. Text embedded in images is not used as a verified product specification."
+  }
+}
